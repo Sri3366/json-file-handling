@@ -1,0 +1,22 @@
+[
+    {
+        "movie_name": "Og",
+        "Release_date": 2025,
+        "movie_result": "hit"
+    },
+    {
+        "movie_name": "spirit",
+        "Release_date": 2026,
+        "movie_result": "Blockbuster"
+    },
+    {
+        "movie_name": "pushpa",
+        "Release_date": 2023,
+        "movie_result": "hit"
+    },
+    {
+        "movie_name": "Eesha",
+        "Release_date": 2025,
+        "movie_result": "Average"
+    }
+]
